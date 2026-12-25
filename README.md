@@ -1,20 +1,10 @@
-# ЭВМ-МАНУФАКТУРА
+# Нейро-ЭВМ Мануфактура
 
-НИП / НПО / ЛЦИ «ЭВМ-мануфактура» — русская витрина студии.
+- https://neuro-evm-manufactory.ru
+- https://нейро-эвм-мануфактура.рф
 
-**NEURO MAINFRAME MANUFACTORY (NMM)**
+---
 
-> PER ASPERA AD ASTRA
+✯ Per Aspera Ad Astra ✯
 
-## Состав
-- `index.html` — главная страница
-- `style.css` — минималистичный стиль (тёмная/светлая тема)
-- `logo_dark.svg`, `logo_light.svg` — фирменный знак
-- `CNAME` — нейро-эвм-мануфактура.рф
-
-## Публикация
-GitHub Pages → ветка `main`. Домен привязывается через CNAME + DNS-записи регистратора.
-
-## Проекты ЛЦИ
-- Pixel Squad Game — в разработке
-- Портфель: AtomBall, Stack Blocks, Cars Tuning Master, Vivaldia, VoxelTanks 3D
+[dark7samurai](https://github.com/dark7samurai) © 2026 | 18+
